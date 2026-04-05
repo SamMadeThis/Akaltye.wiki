@@ -22,7 +22,7 @@ Roboto Mono 300 | --font-mono | Badges, labels, metadata, timestamps, chips
 <li><strong>Phonetic</strong> — <code>--clr-surface-a20</code> (dark on white)</li>
 <li><strong>Examples</strong> — <code>--clr-surface-tonal-a20</code> (dark on white)</li>
 <li>
-<img width="829" height="639" alt="image" src="https://github.com/user-attachments/assets/a0ed8266-c9d3-4f86-b6fd-d7ca239df4e5" />
+<img width="600"  alt="image" src="https://github.com/user-attachments/assets/a0ed8266-c9d3-4f86-b6fd-d7ca239df4e5" />
 </li>
 
 </ul>
