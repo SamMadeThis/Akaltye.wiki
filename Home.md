@@ -5,6 +5,12 @@
 <p><strong>Live site:</strong> https://akaltye.netlify.app<br>
 <strong>Repository:</strong> https://github.com/SamMadeThis/Akaltye</p>
 <hr>
+<p>Home page</p>
+<img width="400"  alt="image" src="https://github.com/user-attachments/assets/cda33d25-62e9-47a2-906c-8fd264945608" />
+
+
+
+
 <h2>Quick Links</h2>
 
   |  
