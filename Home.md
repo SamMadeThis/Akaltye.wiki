@@ -73,7 +73,7 @@ A language learning app for Eastern & Central Arrernte, built to support preserv
 | [[Design System](https://github.com/SamMadeThis/Akaltye/wiki/Design-system)](Design-System) | Fonts, colours, icons, WCAG fixes |
 | [[Word Data & Lexicon](https://github.com/SamMadeThis/Akaltye/wiki/Word-data-and-lexicon)](Word-Data-&-Lexicon) | words-data.js structure, groups, tags |
 | [[Quiz System](https://github.com/SamMadeThis/Akaltye/wiki/Quiz-System)](Quiz-System) | Modes, localStorage, scoring |
-| [[Design Decisions](link)](Design-Decisions) | Rationale behind key choices |
+| [[Design Decisions](https://github.com/SamMadeThis/Akaltye/wiki/Design-Decisions)](Design-Decisions) | Rationale behind key choices |
 
 ---
 
