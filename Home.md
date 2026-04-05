@@ -57,7 +57,7 @@ A language learning app for Eastern & Central Arrernte, built to support preserv
 | | |
 |---|---|
 | [[Deployment & Services](link)](Deployment-&-Services) | Netlify, Firebase, GitHub Actions, secrets |
-| [[Design System](link)](Design-System) | Fonts, colours, icons, WCAG fixes |
+| [[Design System](https://github.com/SamMadeThis/Akaltye/wiki/Design-system)](Design-System) | Fonts, colours, icons, WCAG fixes |
 | [[Word Data & Lexicon](link)](Word-Data-&-Lexicon) | words-data.js structure, groups, tags |
 | [[Quiz System](link)](Quiz-System) | Modes, localStorage, scoring |
 | [[Design Decisions](link)](Design-Decisions) | Rationale behind key choices |
