@@ -56,11 +56,11 @@ A language learning app for Eastern & Central Arrernte, built to support preserv
 
 | | |
 |---|---|
-| [[Deployment & Services](https://claude.ai/chat/Deployment-&-Services)](Deployment-&-Services) | Netlify, Firebase, GitHub Actions, secrets |
-| [[Design System](https://claude.ai/chat/Design-System)](Design-System) | Fonts, colours, icons, WCAG fixes |
-| [[Word Data & Lexicon](https://claude.ai/chat/Word-Data-&-Lexicon)](Word-Data-&-Lexicon) | words-data.js structure, groups, tags |
-| [[Quiz System](https://claude.ai/chat/Quiz-System)](Quiz-System) | Modes, localStorage, scoring |
-| [[Design Decisions](https://claude.ai/chat/Design-Decisions)](Design-Decisions) | Rationale behind key choices |
+| [[Deployment & Services](link)](Deployment-&-Services) | Netlify, Firebase, GitHub Actions, secrets |
+| [[Design System](link)](Design-System) | Fonts, colours, icons, WCAG fixes |
+| [[Word Data & Lexicon](link)](Word-Data-&-Lexicon) | words-data.js structure, groups, tags |
+| [[Quiz System](link)](Quiz-System) | Modes, localStorage, scoring |
+| [[Design Decisions](link)](Design-Decisions) | Rationale behind key choices |
 
 ---
 
