@@ -49,7 +49,14 @@ Design Decisions | Rationale behind key choices
     └── resources.html          ← language resources
 </code></pre></body></html><!--EndFragment-->
 </body>
-</html># Akaltye — Project Wiki
+
+<p>Nav Menu</p>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/608e0a84-87e2-408f-87fb-354226277da9" />
+
+
+</html>
+
+## Akaltye — Project Wiki
 
 A language learning app for Eastern & Central Arrernte, built to support preservation and revitalisation of language spoken by fewer than 4,000 people.
 
